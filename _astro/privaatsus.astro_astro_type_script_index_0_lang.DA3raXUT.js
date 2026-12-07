@@ -1,0 +1,1 @@
+import{n as e,t}from"./consent.C_BD_DQX.js";var n={granted:`lubatud`,denied:`keelatud`},r=document.querySelector(`[data-consent-state]`),i=()=>{let e=t();r.textContent=e?n[e]:`vastus puudub`};for(let t of document.querySelectorAll(`[data-consent]`))t.addEventListener(`click`,()=>{e(t.dataset.consent),i()});i();
