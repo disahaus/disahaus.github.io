@@ -1,1 +1,0 @@
-import{F as a}from"./FrontPageScreen.CAby7y_m.js";import"./runtime-dom.esm-bundler.BHmltP4b.js";import"./consent.BtCuQJDF.js";/* empty css                       */import"./_plugin-vue_export-helper.DlAUqK2U.js";export{a as default};
